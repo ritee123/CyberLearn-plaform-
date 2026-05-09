@@ -1,0 +1,66 @@
+export const courses = [
+  {
+    id: '1',
+    title: 'Web Security Basics',
+    description: 'Learn the fundamentals of web security and how to protect applications',
+    progress: 67,
+    modules: 12,
+    difficulty: 'Beginner',
+    color: '#10b981',
+    icon: '🔐',
+  },
+  {
+    id: '2',
+    title: 'Network Security',
+    description: 'Understanding network protocols and infrastructure security',
+    progress: 45,
+    modules: 14,
+    difficulty: 'Intermediate',
+    color: '#3b82f6',
+    icon: '🌐',
+  },
+  {
+    id: '3',
+    title: 'Ethical Hacking',
+    description: 'Penetration testing and vulnerability assessment techniques',
+    progress: 23,
+    modules: 18,
+    difficulty: 'Advanced',
+    color: '#f59e0b',
+    icon: '⚔️',
+  },
+  {
+    id: '4',
+    title: 'Cybersecurity Basics',
+    description: 'Build strong cybersecurity foundations and best practices',
+    progress: 89,
+    modules: 10,
+    difficulty: 'Beginner',
+    color: '#8b5cf6',
+    icon: '🛡️',
+  },
+];
+
+export const learningPaths = [
+  {
+    id: 'path-1',
+    title: 'Beginner Path',
+    description: 'Perfect for newcomers to cybersecurity',
+    modules: 12,
+    difficulty: 'Beginner',
+  },
+  {
+    id: 'path-2',
+    title: 'Cybersecurity Specialist',
+    description: 'Build strong cybersecurity foundations',
+    modules: 16,
+    difficulty: 'Intermediate',
+  },
+  {
+    id: 'path-3',
+    title: 'Penetration Tester',
+    description: 'Learn ethical hacking and penetration testing',
+    modules: 20,
+    difficulty: 'Advanced',
+  },
+];
